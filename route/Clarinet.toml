@@ -1,0 +1,11 @@
+[project]
+name = "route"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.route-optimization]
+path = "contracts/route-optimization.clar"
+depends_on = []
